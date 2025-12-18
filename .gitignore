@@ -1,0 +1,14 @@
+# Binaries
+log-service
+main
+*.exe
+
+# Environment
+.env
+
+# Editor
+.vscode/
+.idea/
+
+# Coverage
+coverage.out

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package log.v1;
+
+option go_package = "pkg/api/v1;logv1";
+
+service LogService {
+  rpc SaveLog (LogRequest) returns (LogResponse);
+}
+
+message LogRequest {
+  string message = 1;
+}
+
+message LogResponse {
+  bool success = 1;
+  string error = 2;
+}
